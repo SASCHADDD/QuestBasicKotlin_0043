@@ -1,3 +1,8 @@
 # QuestBasicKotlin_0043
-
+variable & string templates
 <img width="1680" height="1050" alt="Screenshot 2025-10-10 at 9 37 11 PM" src="https://github.com/user-attachments/assets/00ece453-4e95-458c-9e2f-f60578f2e955" />
+
+TIPE DATA DASAR
+<img width="1680" height="1050" alt="Screenshot 2025-10-10 at 9 59 46 PM" src="https://github.com/user-attachments/assets/23e55cc9-eedd-4297-aea3-0b4ede44f1e6" />
+
+
