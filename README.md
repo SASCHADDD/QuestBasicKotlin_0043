@@ -1,42 +1,55 @@
 # QuestBasicKotlin_0043
-1.variable & string templates
+1. variable & string templates
 <img width="1680" height="1050" alt="Screenshot 2025-10-10 at 9 37 11 PM" src="https://github.com/user-attachments/assets/00ece453-4e95-458c-9e2f-f60578f2e955" />
 
-2.TIPE DATA DASAR
+2. Tipe Data Dasar
 <img width="1680" height="1050" alt="Screenshot 2025-10-10 at 9 59 46 PM" src="https://github.com/user-attachments/assets/23e55cc9-eedd-4297-aea3-0b4ede44f1e6" />
 
-3.collection 
+3. Collection 
 list
 <img width="1680" height="1050" alt="Screenshot 2025-10-10 at 10 10 09 PM" src="https://github.com/user-attachments/assets/50a5bc1a-a07d-4f28-a1b5-b7badb4d1da7" />
-versi yang lebih aman:
+  versi yang lebih aman:
 <img width="1680" height="1050" alt="Screenshot 2025-10-10 at 11 36 31 PM" src="https://github.com/user-attachments/assets/b52d50e8-b602-484c-bb48-fa4581d43f88" />
 
 set
 <img width="1680" height="1050" alt="Screenshot 2025-10-10 at 10 20 49 PM" src="https://github.com/user-attachments/assets/73b0e676-9553-49ba-9e97-abf45d3d2372" />
-versi yang lebih aman:
+  versi yang lebih aman:
 <img width="1680" height="1050" alt="Screenshot 2025-10-10 at 11 39 01 PM" src="https://github.com/user-attachments/assets/613e6ace-00f3-453b-b203-45804be15b9f" />
 
 map
 <img width="1680" height="1050" alt="Screenshot 2025-10-10 at 10 21 47 PM" src="https://github.com/user-attachments/assets/2fac61f1-5254-427e-bcd1-37c10b0742ed" />
-versi yang lebih aman:
+  versi yang lebih aman:
 <img width="1680" height="1050" alt="Screenshot 2025-10-10 at 11 42 07 PM" src="https://github.com/user-attachments/assets/3ce903ee-dd3c-4bfc-8992-1c3a49964207" />
-mengambil nilai berdasarkan key:
+  mengambil nilai berdasarkan key:
 <img width="1680" height="1050" alt="Screenshot 2025-10-10 at 11 45 54 PM" src="https://github.com/user-attachments/assets/ca3b34b6-1567-49f7-9b59-5a0ad432d63a" />
 
-4.Conditional expressions
-if:
+4. Conditional expressions
+  if:
 <img width="1680" height="1050" alt="Screenshot 2025-10-11 at 12 02 34 AM" src="https://github.com/user-attachments/assets/a4326a9c-1546-4291-becf-16d7484b1a3d" />
 <img width="1680" height="1050" alt="Screenshot 2025-10-11 at 12 02 52 AM" src="https://github.com/user-attachments/assets/ba0c16e2-39da-42b8-bafd-4a33212ed74c" />
 
 When:
-(contoh 1)
+  (contoh 1)
 <img width="1680" height="1050" alt="Screenshot 2025-10-10 at 11 56 33 PM" src="https://github.com/user-attachments/assets/69052ca6-c460-4f1f-82cf-8cfb76fac8f8" />
 <img width="1680" height="1050" alt="Screenshot 2025-10-10 at 11 57 12 PM" src="https://github.com/user-attachments/assets/34bc564a-7526-41aa-88ea-8f8077edc874" />
 <img width="1680" height="1050" alt="Screenshot 2025-10-10 at 11 57 38 PM" src="https://github.com/user-attachments/assets/847e64c8-fc9e-4678-85c8-ce54c500ef42" />
-(contoh 2)
+  (contoh 2)
 <img width="1680" height="1050" alt="Screenshot 2025-10-10 at 11 58 44 PM" src="https://github.com/user-attachments/assets/3a4e8f7d-69c5-4026-923d-15fe2b654db6" />
 <img width="1680" height="1050" alt="Screenshot 2025-10-10 at 11 59 10 PM" src="https://github.com/user-attachments/assets/48dbb502-e4c5-4233-8652-4436823b54bd" />
 <img width="1680" height="1050" alt="Screenshot 2025-10-10 at 11 59 34 PM" src="https://github.com/user-attachments/assets/7f30fd28-a0f9-45b5-a119-f1780b2449ad" />
 
+5. Loops
+For:
+<img width="1680" height="1050" alt="Screenshot 2025-10-11 at 12 09 56 AM" src="https://github.com/user-attachments/assets/e6480a5d-41c0-40e1-8dce-c3f79f994ef8" />
+ dengan beberapa range lainya:
+<img width="1680" height="1050" alt="Screenshot 2025-10-11 at 12 09 23 AM" src="https://github.com/user-attachments/assets/a95f6eb2-5f25-4c17-9d8e-8d4135e21a95" />
+<img width="1680" height="1050" alt="Screenshot 2025-10-11 at 12 11 02 AM" src="https://github.com/user-attachments/assets/b4ef26bf-64f7-4b56-b8ef-22f13aa3441e" />
+<img width="1680" height="1050" alt="Screenshot 2025-10-11 at 12 11 35 AM" src="https://github.com/user-attachments/assets/cbf98d7a-18ee-4837-bb17-0ecacc95f685" />
+
+while:
+<img width="1680" height="1050" alt="Screenshot 2025-10-11 at 12 13 50 AM" src="https://github.com/user-attachments/assets/6fd24db8-d873-4d6a-b590-586e877072de" />
+<img width="1680" height="1050" alt="Screenshot 2025-10-11 at 12 14 52 AM" src="https://github.com/user-attachments/assets/befbe783-3c9b-4909-b471-2876ff172734" />
+
+  
 
 
