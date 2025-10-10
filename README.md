@@ -1,11 +1,11 @@
 # QuestBasicKotlin_0043
-variable & string templates
+1.variable & string templates
 <img width="1680" height="1050" alt="Screenshot 2025-10-10 at 9 37 11 PM" src="https://github.com/user-attachments/assets/00ece453-4e95-458c-9e2f-f60578f2e955" />
 
-TIPE DATA DASAR
+2.TIPE DATA DASAR
 <img width="1680" height="1050" alt="Screenshot 2025-10-10 at 9 59 46 PM" src="https://github.com/user-attachments/assets/23e55cc9-eedd-4297-aea3-0b4ede44f1e6" />
 
-collection 
+3.collection 
 list
 <img width="1680" height="1050" alt="Screenshot 2025-10-10 at 10 10 09 PM" src="https://github.com/user-attachments/assets/50a5bc1a-a07d-4f28-a1b5-b7badb4d1da7" />
 versi yang lebih aman:
@@ -22,3 +22,21 @@ versi yang lebih aman:
 <img width="1680" height="1050" alt="Screenshot 2025-10-10 at 11 42 07 PM" src="https://github.com/user-attachments/assets/3ce903ee-dd3c-4bfc-8992-1c3a49964207" />
 mengambil nilai berdasarkan key:
 <img width="1680" height="1050" alt="Screenshot 2025-10-10 at 11 45 54 PM" src="https://github.com/user-attachments/assets/ca3b34b6-1567-49f7-9b59-5a0ad432d63a" />
+
+4.Conditional expressions
+if:
+<img width="1680" height="1050" alt="Screenshot 2025-10-11 at 12 02 34 AM" src="https://github.com/user-attachments/assets/a4326a9c-1546-4291-becf-16d7484b1a3d" />
+<img width="1680" height="1050" alt="Screenshot 2025-10-11 at 12 02 52 AM" src="https://github.com/user-attachments/assets/ba0c16e2-39da-42b8-bafd-4a33212ed74c" />
+
+When:
+(contoh 1)
+<img width="1680" height="1050" alt="Screenshot 2025-10-10 at 11 56 33 PM" src="https://github.com/user-attachments/assets/69052ca6-c460-4f1f-82cf-8cfb76fac8f8" />
+<img width="1680" height="1050" alt="Screenshot 2025-10-10 at 11 57 12 PM" src="https://github.com/user-attachments/assets/34bc564a-7526-41aa-88ea-8f8077edc874" />
+<img width="1680" height="1050" alt="Screenshot 2025-10-10 at 11 57 38 PM" src="https://github.com/user-attachments/assets/847e64c8-fc9e-4678-85c8-ce54c500ef42" />
+(contoh 2)
+<img width="1680" height="1050" alt="Screenshot 2025-10-10 at 11 58 44 PM" src="https://github.com/user-attachments/assets/3a4e8f7d-69c5-4026-923d-15fe2b654db6" />
+<img width="1680" height="1050" alt="Screenshot 2025-10-10 at 11 59 10 PM" src="https://github.com/user-attachments/assets/48dbb502-e4c5-4233-8652-4436823b54bd" />
+<img width="1680" height="1050" alt="Screenshot 2025-10-10 at 11 59 34 PM" src="https://github.com/user-attachments/assets/7f30fd28-a0f9-45b5-a119-f1780b2449ad" />
+
+
+
