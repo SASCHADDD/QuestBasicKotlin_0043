@@ -83,3 +83,6 @@ while:
  <img width="1680" height="1050" alt="Screenshot 2025-10-11 at 7 17 55 PM" src="https://github.com/user-attachments/assets/3bc501cb-d0e7-454b-9ac6-d339f111c272" />
 16. Check for null values
 <img width="1680" height="1050" alt="Screenshot 2025-10-11 at 7 20 08 PM" src="https://github.com/user-attachments/assets/b825d345-8825-46fb-913c-ffff75e9c09d" />
+
+17.Use safe calls
+    <img width="1680" height="1050" alt="Screenshot 2025-10-11 at 7 23 16 PM" src="https://github.com/user-attachments/assets/cc85e773-9529-4de3-8de1-b1c963321d64" />
