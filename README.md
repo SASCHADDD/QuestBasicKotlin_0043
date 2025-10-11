@@ -74,3 +74,6 @@ while:
 
 13. compare intances
 <img width="1680" height="1050" alt="Screenshot 2025-10-11 at 7 10 17 PM" src="https://github.com/user-attachments/assets/c9e1ec98-9416-4e78-871a-d7d3797cb0cb" />
+
+14.Copy instance
+<img width="1680" height="1050" alt="Screenshot 2025-10-11 at 7 13 11 PM" src="https://github.com/user-attachments/assets/c8b7f8ff-620e-45e7-a8ff-2ad5175e5f16" />
