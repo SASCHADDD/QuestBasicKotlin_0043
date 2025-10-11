@@ -66,4 +66,6 @@ while:
     <img width="1680" height="1050" alt="Screenshot 2025-10-11 at 6 58 41 PM" src="https://github.com/user-attachments/assets/dc964992-9f7a-44c0-abd5-642a125432ff" />
     <img width="1680" height="1050" alt="Screenshot 2025-10-11 at 6 59 57 PM" src="https://github.com/user-attachments/assets/2d4d0201-f1ea-4758-ada1-68f380378440" />
 
-11. 
+11. classes
+<img width="1680" height="1050" alt="Screenshot 2025-10-11 at 7 05 29 PM" src="https://github.com/user-attachments/assets/14742dfe-dacf-4fe2-beee-38ad9a1de95a" /><img width="1680" height="1050" alt="Screenshot 2025-10-11 at 7 06 20 PM" src="https://github.com/user-attachments/assets/99abf1a7-dbad-4e16-a385-77037d0a9709" />
+
