@@ -86,3 +86,6 @@ while:
 
 17.Use safe calls
     <img width="1680" height="1050" alt="Screenshot 2025-10-11 at 7 23 16 PM" src="https://github.com/user-attachments/assets/cc85e773-9529-4de3-8de1-b1c963321d64" />
+
+18. Use Elvis operator
+<img width="1680" height="1050" alt="Screenshot 2025-10-11 at 7 31 26 PM" src="https://github.com/user-attachments/assets/f5924717-ed21-49b5-9b50-d1448623b037" />
