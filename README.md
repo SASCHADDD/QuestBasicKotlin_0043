@@ -69,3 +69,8 @@ while:
 11. classes
 <img width="1680" height="1050" alt="Screenshot 2025-10-11 at 7 05 29 PM" src="https://github.com/user-attachments/assets/14742dfe-dacf-4fe2-beee-38ad9a1de95a" /><img width="1680" height="1050" alt="Screenshot 2025-10-11 at 7 06 20 PM" src="https://github.com/user-attachments/assets/99abf1a7-dbad-4e16-a385-77037d0a9709" />
 
+12. Print as string
+<img width="1680" height="1050" alt="Screenshot 2025-10-11 at 7 07 34 PM" src="https://github.com/user-attachments/assets/b4520275-9f96-4301-a1ba-35348a9f89ed" />
+
+13. compare intances
+    
