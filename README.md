@@ -54,6 +54,7 @@ while:
 <img width="1680" height="1050" alt="Screenshot 2025-10-11 at 11 59 45 AM" src="https://github.com/user-attachments/assets/f720abdd-769e-4216-bbdb-26e5dacf5058" />
 
 7. Named arguments
-<img width="1680" height="1050" alt="Screenshot 2025-10-11 at 6 43 01 PM" src="https://github.com/user-attachments/assets/47691b92-4b16-43ed-b385-bd1617dcd916" />
+<img width="1680" height="1050" alt="Screenshot 2025-10-11 at 6 53 29 PM" src="https://github.com/user-attachments/assets/74cd1438-9f0a-49f8-bad4-d55fdb0b115c" />
 
-
+8. Default parameter values
+<img width="1680" height="1050" alt="Screenshot 2025-10-11 at 6 54 38 PM" src="https://github.com/user-attachments/assets/62dfd79e-1787-45f6-ae2f-466a16006041" />
