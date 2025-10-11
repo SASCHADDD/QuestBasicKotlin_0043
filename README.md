@@ -77,3 +77,9 @@ while:
 
 14.Copy instance
 <img width="1680" height="1050" alt="Screenshot 2025-10-11 at 7 13 11 PM" src="https://github.com/user-attachments/assets/c8b7f8ff-620e-45e7-a8ff-2ad5175e5f16" />
+
+15. null safety : (Nullable types)
+
+ <img width="1680" height="1050" alt="Screenshot 2025-10-11 at 7 17 55 PM" src="https://github.com/user-attachments/assets/3bc501cb-d0e7-454b-9ac6-d339f111c272" />
+16. Check for null values
+<img width="1680" height="1050" alt="Screenshot 2025-10-11 at 7 20 08 PM" src="https://github.com/user-attachments/assets/b825d345-8825-46fb-913c-ffff75e9c09d" />
