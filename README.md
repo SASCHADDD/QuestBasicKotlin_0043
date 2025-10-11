@@ -58,3 +58,12 @@ while:
 
 8. Default parameter values
 <img width="1680" height="1050" alt="Screenshot 2025-10-11 at 6 54 38 PM" src="https://github.com/user-attachments/assets/62dfd79e-1787-45f6-ae2f-466a16006041" />
+
+9. Functions without return
+<img width="1680" height="1050" alt="Screenshot 2025-10-11 at 6 57 33 PM" src="https://github.com/user-attachments/assets/f913eb5a-2a3f-44dc-bec3-151494cb7107" />
+
+10. Lambda expressions
+    <img width="1680" height="1050" alt="Screenshot 2025-10-11 at 6 58 41 PM" src="https://github.com/user-attachments/assets/dc964992-9f7a-44c0-abd5-642a125432ff" />
+    <img width="1680" height="1050" alt="Screenshot 2025-10-11 at 6 59 57 PM" src="https://github.com/user-attachments/assets/2d4d0201-f1ea-4758-ada1-68f380378440" />
+
+11. 
