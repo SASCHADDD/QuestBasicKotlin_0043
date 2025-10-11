@@ -73,4 +73,4 @@ while:
 <img width="1680" height="1050" alt="Screenshot 2025-10-11 at 7 07 34 PM" src="https://github.com/user-attachments/assets/b4520275-9f96-4301-a1ba-35348a9f89ed" />
 
 13. compare intances
-    
+<img width="1680" height="1050" alt="Screenshot 2025-10-11 at 7 10 17 PM" src="https://github.com/user-attachments/assets/c9e1ec98-9416-4e78-871a-d7d3797cb0cb" />
