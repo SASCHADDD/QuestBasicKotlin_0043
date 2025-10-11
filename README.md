@@ -50,6 +50,7 @@ while:
 <img width="1680" height="1050" alt="Screenshot 2025-10-11 at 12 13 50 AM" src="https://github.com/user-attachments/assets/6fd24db8-d873-4d6a-b590-586e877072de" />
 <img width="1680" height="1050" alt="Screenshot 2025-10-11 at 12 14 52 AM" src="https://github.com/user-attachments/assets/befbe783-3c9b-4909-b471-2876ff172734" />
 
-  
+6. Functions
+<img width="1680" height="1050" alt="Screenshot 2025-10-11 at 11 59 45 AM" src="https://github.com/user-attachments/assets/f720abdd-769e-4216-bbdb-26e5dacf5058" />
 
 
